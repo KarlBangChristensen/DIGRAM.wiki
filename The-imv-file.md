@@ -1,5 +1,3 @@
-### The imv file
-
 Saved as `C:\Dropbox\GRM\DIGRAM.imv` the imv file looks like this
 
 ```
