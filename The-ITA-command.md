@@ -1,9 +1,8 @@
 The ITA command has the format
-
 ```
-ITA 
+ITA 0 100 999
 ```
-
+where different numbers can be used to request different analyses:
 ```
     0 : Reduce model
     1 : tests of local independence
