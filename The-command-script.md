@@ -1,6 +1,4 @@
-### The command script
-
-Saved as `C:\Dropbox\GRM\DIGRAM.cmd` the command file looks like this
+Saved as, e.g., `C:\Dropbox\GRM\DIGRAM.cmd` the command file looks like this
 
 ```
 ITEMS abcdefgh
